@@ -12,7 +12,7 @@ status is-interactive; or return
 set -l tty_name (tty 2>/dev/null)
 if not string match -q '/dev/tty*' "$tty_name"
     if test -x /usr/bin/fastfetch
-        fastfetch
+        #fastfetch
     end
 end
 
