@@ -27,5 +27,8 @@ vesktop
 spicetify
 
 ### TERMINAL
+git
+github-cli
+fish
 kitty
 zoxide
