@@ -391,3 +391,13 @@ hl.window_rule({
 	move = "20 monitor_h-120",
 	float = true,
 })
+hl.window_rule({
+	match = { class = "kitty" },
+	float = true,
+	size = "800 450",
+})
+hl.window_rule({
+	match = { class = "zen" },
+	float = true,
+	size = "1300 800",
+})
